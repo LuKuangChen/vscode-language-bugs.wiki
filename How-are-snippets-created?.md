@@ -87,7 +87,7 @@ Distribution snippets are generated with the following script. The `names` and `
 				return [
 					name,
 					{
-						"prefix": operator,
+						"prefix": notation.split(" ~ ")[1],
 						"body": [body]
 					}
 				];
@@ -231,7 +231,7 @@ Function snippets are generated with the following script. The `notations` and `
 			return [
 				name,
 				{
-					"prefix": name,
+					"prefix": notation,
 					"body": name + "(" + args.map(stringifyArg).join(", ") + ")",
 					description
 				}
