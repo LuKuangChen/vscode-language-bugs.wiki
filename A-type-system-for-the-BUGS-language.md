@@ -15,3 +15,5 @@ Other constraints
 - "On the left-hand-side of a relation, an expression that always evaluates to a fixed value is allowed for an index, whether it is a constant or a function of data."
 - "On the right-hand-side [of a relation] the index can be a fixed value or a named node"
 - "Functions of unobserved nodes are not permitted to appear directly as an index term"
+
+[TODO: Data transformations and after]
