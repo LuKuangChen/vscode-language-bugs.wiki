@@ -1,4 +1,4 @@
-Distribution snippets are generated with the following script. The `names` and `notations` are extracted from the OpenBUGS manual using scripts listed in [Appendix](#Appendix)
+Distribution snippets are generated with the following script. The `names` and `notations` are extracted from the OpenBUGS manual using scripts listed in [Appendix](#Appendix).
 
 ```JS
 {
@@ -97,7 +97,7 @@ Distribution snippets are generated with the following script. The `names` and `
 }
 ```
 
-Function snippets are generated with the following script. The `notations` and `descriptions` are extracted from the OpenBUGS manual using scripts listed in [Appendix](#Appendix)
+Function snippets are generated with the following script. The `notations` and `descriptions` are extracted from the OpenBUGS manual using scripts listed in [Appendix](#Appendix).
 
 ```JS
 {
